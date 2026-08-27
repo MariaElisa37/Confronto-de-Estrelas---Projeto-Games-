@@ -52,7 +52,9 @@ O jogo também possui suporte a toque na tela para movimentação.
 Nesta versão foram realizadas as seguintes modificações:
 
 -- Alteração de cores, textos de efeitos, velocidade e HP (Vida) do jogador e inimigos;
+
 -- Velocidade dos Tiros do jogador;
+
 -- Modificação: Sistema de Boss;
 
   - Implementação de um *Boss* como desafio especial;
