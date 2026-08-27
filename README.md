@@ -57,8 +57,6 @@ Nesta versão foram realizadas as seguintes modificações:
 
 -- Modificação: Sistema de Boss;
 
-    - Implementação de um *Boss* como desafio especial;
-    
-    - O Boss aparece quando o jogador alcança **500 pontos**;
-    
-    - A modificação aumenta a dificuldade e deixa a experiência de jogo mais dinâmica.
+  - Implementação de um *Boss* como desafio especial;
+  - O Boss aparece quando o jogador alcança **500 pontos**;
+  - A modificação aumenta a dificuldade e deixa a experiência de jogo mais dinâmica.
