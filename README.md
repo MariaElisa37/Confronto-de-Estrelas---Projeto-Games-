@@ -2,7 +2,7 @@
 
 ## Desenvolvedor
 
-**Nome:** Maria Elisa B. C. Santos
+**Nome:** Maria Elisa B.C. Santos
 **Turma:** 2º Ano TEC — Desenvolvimento de Sistemas  
 **Instituição:** SENAI  
 **Ano:** 2026
